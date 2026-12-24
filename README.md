@@ -2,7 +2,7 @@
 
 ## Binôme
 - **Zainab BELAKHAL**
-- *(Binôme)*
+- **Islem Faizi**
 
 ---
 
